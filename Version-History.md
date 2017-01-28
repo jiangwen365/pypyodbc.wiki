@@ -1,7 +1,7 @@
 ### History
 **Verson 1.3.4 Jan 28 2017**
-Merge 1.3.3 with Github version.
 
+Merge 1.3.3 with Github version.
 
 **Version 1.3.3 May 25 2014**
 
