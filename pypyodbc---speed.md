@@ -4,6 +4,18 @@ With the [simple benchmark script](https://github.com/jiangwen365/pypyodbc/raw/m
 
 The seconds used to operate 20,000 records on my Lenovo Dual-Core Celeron 2.1G , 3G RAM laptop :
 
+### pypyodbc on CPython 3.6.0
+
+Running with pypyodbc 1.3.4
+
+> Write time: 9.735416889190674 R & W time: 12.324021816253662 Read time: 0.9204015731811523
+
+### pypyodbc on PyPy 5.6
+
+Running with pypyodbc 1.3.4
+
+> Write time: 8.36199998856 R & W time: 9.34499979019 Read  time: 0.421000003815
+
 ### pypyodbc on CPython 2.7.6
 
 Running with pypyodbc 1.3.0
