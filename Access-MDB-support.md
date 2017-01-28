@@ -4,7 +4,8 @@ You can use pypyodbc to easily create an empty Access MDB file on win32 platform
 
 # Just that simple:
 
-``` import pypyodbc
+```python
+ import pypyodbc
 
 pypyodbc.win_create_mdb('D:\database.mdb')
 
@@ -22,7 +23,7 @@ pypyodbc.win_compact_mdb('D:\database.mdb','D:\compacted.mdb')
 
 *   To connect to the created mdb files, and manipulate them with the ODBC interface.
 
-```
+```python
 
 conn = pypyodbc.win_connect_mdb("D:\Your_MDB_file_path.mdb")
 
