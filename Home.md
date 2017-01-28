@@ -14,7 +14,7 @@ Welcome to the pypyodbc wiki!
 >     
 >     
 >     
->     > [A Hello World script of pypyodbc database programing](http://code.google.com/p/pypyodbc/wiki/A_HelloWorld_sample_to_access_mssql_with_python)
+>     > [A Hello World script of pypyodbc database programing](https://github.com/jiangwen365/pypyodbc/wiki/A-Hello-World-script-of-pypyodbc)
 >     > 
 >     > [Built-in Access MDB file creation and compression functions on Windows](https://github.com/jiangwen365/pypyodbc/wiki/Access-MDB-support)
 >     > 
