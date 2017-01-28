@@ -16,7 +16,7 @@ Welcome to the pypyodbc wiki!
 >     
 >     > [A Hello World script of pypyodbc database programing](http://code.google.com/p/pypyodbc/wiki/A_HelloWorld_sample_to_access_mssql_with_python)
 >     > 
->     > [Built-in Access MDB file creation and compression functions on Windows](http://code.google.com/p/pypyodbc/wiki/pypyodbc_for_access_mdb_file)
+>     > [Built-in Access MDB file creation and compression functions on Windows](https://github.com/jiangwen365/pypyodbc/wiki/Access-MDB-support)
 >     > 
 >     > [A DBI 2.0 SQLAlchemy enabler driver for IronPython](http://code.google.com/p/pypyodbc/wiki/Enable_SQLAlchemy_on_IronPython)
 >     > 
