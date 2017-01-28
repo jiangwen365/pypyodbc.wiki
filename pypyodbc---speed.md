@@ -1,4 +1,4 @@
-With the [simple benchmark script](https://github.com/jiangwen365/pypyodbc/raw/master/speed.py) on GitHub, below is the performance scores on Windows
+With the [simple benchmark script](https://github.com/jiangwen365/pypyodbc/raw/master/speed.py) on GitHub, below is the performance scores (seconds, lower is better) on Windows
 
 # Access mdb database
 
