@@ -1,4 +1,4 @@
-# **PyPyODBC functions for generating MDB file**
+# **PyPyODBC Access MDB file support**
 
 You can use pypyodbc to easily create an empty Access MDB file on win32 platform, and also compact existing Access MDB files.
 
@@ -6,10 +6,11 @@ You can use pypyodbc to easily create an empty Access MDB file on win32 platform
 
 ```python
 import pypyodbc
+# Create a brand new database and get the connection of it
+connection = pypyodbc.win_create_mdb('D:\database.mdb')
 
-pypyodbc.win_create_mdb('D:\database.mdb')
-
-connection = pypyodbc.win_connect_mdb('D:\database.mdb') 
+# Or you can connect to an existing database
+connection = pypyodbc.win_connect_mdb('D:\database.mdb')
 
 connection.cursor().execute('CREATE TABLE t1 (id COUNTER PRIMARY KEY, name CHAR(25));').commit() 
 connection.close()
