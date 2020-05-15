@@ -6,7 +6,11 @@ There are 3 types of time out in ODBC: Connection Timeout - which is basically t
 
 Before connecting, set the value of pypyodbc.connection_timeout:
 
-`import pypyodbc pypyodbc.connection_timeout = 10 conn = pypyodbc.connect('dsn=mssql')`
+```
+import pypyodbc
+pypyodbc.connection_timeout = 10
+conn = pypyodbc.connect('dsn=mssql')
+```
 
 After connecting, use the set_connection_timeout method:
 
