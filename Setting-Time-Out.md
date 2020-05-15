@@ -14,16 +14,41 @@ conn = pypyodbc.connect('dsn=mssql')
 
 After connecting, use the set_connection_timeout method:
 
-`import pypyodbc conn = pypyodbc.connect('dsn=mssql') conn.set_connection_timeout(10)`
+```
+import pypyodbc
+conn = pypyodbc.connect('dsn=mssql')
+conn.set_connection_timeout(10)
+```
 
 ## Setting Login Time Out
 
-Use the timeout keyword when connecting to a data source `import pypyodbc pypyodbc.connection_timeout = 10 conn = pypyodbc.connect('dsn=mssql', timeout = 10)`
+Use the timeout keyword when connecting to a data source 
+
+```
+import pypyodbc 
+pypyodbc.connection_timeout = 10 
+conn = pypyodbc.connect('dsn=mssql', timeout = 10)
+```
 
 ## Setting Query Time Out
 
-Set the timeout property of a connection object when cursors haven't been created. `conn = pypyodbc.connect('dsn=mssql') conn.timeout = 10 cur = conn.cursor() cur.execute("WAITFOR DELAY '00:00:04'")`
+Set the timeout property of a connection object when cursors haven't been created. 
+
+```
+import pypyodbc
+conn = pypyodbc.connect('dsn=mssql')
+conn.timeout = 10
+cur = conn.cursor() 
+cur.execute("WAITFOR DELAY '00:00:04'")
+```
+
 
 Or use the set_timeout method of cursor after it has been created:
 
-`conn = pypyodbc.connect('dsn=mssql') cur = conn.cursor() cur.set_timeout(10) cur.execute("WAITFOR DELAY '00:00:04'")`
+```
+import pypyodbc 
+conn = pypyodbc.connect('dsn=mssql') 
+cur = conn.cursor() 
+cur.set_timeout(10) 
+cur.execute("WAITFOR DELAY '00:00:04'")
+```
